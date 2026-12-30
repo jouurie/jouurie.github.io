@@ -1,0 +1,9 @@
+@media(any-hover:hover) and (any-pointer:fine){
+html.rie-cursors-ready,html.rie-cursors-ready body{cursor:var(--rie-cursor-normal),auto;}
+html.rie-cursors-ready :is(a,button,select,summary,label[for],[role="button"],input[type="checkbox"],input[type="radio"]):not(:disabled){cursor:var(--rie-cursor-link),pointer;}
+html.rie-cursors-ready :is(.directory-window .desktop-titlebar,.mail-titlebar){cursor:var(--rie-cursor-normal),default;}
+html.rie-cursors-ready{animation:rie-cursor-normal 0.4s step-end infinite,rie-cursor-link 0.4s step-end infinite;}
+@keyframes rie-cursor-normal{0%,100%{--rie-cursor-normal:var(--rie-cursor-normal-0) 0 0;}50%{--rie-cursor-normal:var(--rie-cursor-normal-1) 0 0;}}
+@keyframes rie-cursor-link{0%,100%{--rie-cursor-link:var(--rie-cursor-link-0) 0 0;}50%{--rie-cursor-link:var(--rie-cursor-link-1) 0 0;}}
+}
+:is(input:not([type="button"]):not([type="submit"]):not([type="checkbox"]):not([type="radio"]),textarea,[contenteditable="true"]){cursor:text}
